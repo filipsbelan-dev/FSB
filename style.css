@@ -417,7 +417,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   border-left: 1px solid var(--border);
   max-width: 1200px;
   margin: 0 auto;
