@@ -1,10 +1,10 @@
 /* =============================================
    FILIP S. BELAN — style.css
-   Dark luxury: #0a0a0a / #c9a84c / #f5f0e8
+   Dark luxury: #000000 / #c9a84c / #f5f0e8
    ============================================= */
 
 :root {
-  --black: #0a0a0a;
+  --black: #000000;
   --black-2: #111111;
   --black-3: #1a1a1a;
   --gold: #c9a84c;
@@ -58,7 +58,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 /* ===================== NAVBAR ===================== */
 .navbar {
-  background: #000;
+  background: var(--black);
   position: fixed;
   top: 0; left: 0; right: 0;
   height: var(--nav-h);
@@ -202,7 +202,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: #000;
+  background: var(--black);
 }
 
 .hero-noise {
@@ -410,7 +410,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 /* ===================== SERVICES PREVIEW ===================== */
 .services-preview {
-  background: #000;
+  background: var(--black);
   padding: 7rem 0;
   border-top: 1px solid var(--border);
 }
@@ -509,7 +509,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .portfolio-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(10,10,10,0.7);
+  background: rgba(0, 0, 0, 0.7);
   display: flex;
   align-items: flex-end;
   padding: 1.25rem;
@@ -711,7 +711,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .gallery-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(10,10,10,0.65);
+  background: rgba(0, 0, 0, 0.65);
   display: flex;
   align-items: flex-end;
   padding: 1rem;
@@ -1072,7 +1072,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
     position: fixed;
     top: var(--nav-h);
     left: 0; right: 0;
-    background: #000;
+    background: var(--black);
     flex-direction: column;
     padding: 2rem 5vw;
     gap: 1.5rem;
@@ -1149,7 +1149,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 /* ===================== REVIEWS SECTION ===================== */
 .reviews-section {
-  background: #000;
+  background: var(--black);
   padding: 7rem 0;
   border-top: 1px solid var(--border);
   overflow: hidden;
@@ -1472,7 +1472,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   position: fixed;
   top: 0; left: 0;
   width: 100%; height: 100%;
-  background: rgba(10, 10, 10, 0.95);
+  background: rgba(0, 0, 0, 0.95);
   display: flex;
   align-items: center;
   justify-content: center;
